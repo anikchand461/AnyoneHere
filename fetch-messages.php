@@ -8,6 +8,15 @@ if (!isset($_SESSION["user_id"])) {
     exit();
 }
 
+
+// Delete messages older than 24 hours
+
+$sql = "DELETE FROM messages
+        WHERE created_at < NOW() - INTERVAL 1 DAY";
+
+$conn->query($sql);
+
+
 if (!isset($_GET["receiver_id"])) {
     exit();
 }
