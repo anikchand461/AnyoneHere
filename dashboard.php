@@ -124,7 +124,7 @@ $result = $stmt->get_result();
 
 
                         <a
-                            href="chat.php?user_id=<?php echo $user["id"]; ?>"
+                            href="conversation.php?user_id=<?php echo $user["id"]; ?>"
                             class="user-card"
                         >
 
