@@ -18,7 +18,7 @@ No frameworks. No build step. Just clean code and live conversations.
 <br>
 
 <div align="center">
-  <img src="login-screen.png" alt="AnyoneHere login screen" width="580">
+  <img src="login-screen.png" alt="AnyoneHere login screen" width="750">
 </div>
 
 <br>
